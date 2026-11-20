@@ -2,3 +2,4 @@
 
 - Revision 1: Benchmark single-threaded sequential baseline on 500k records
 - Revision 2: Refine task chunking granularity in ParallelProcessor
+- Revision 3: Document thread contention and speedup scaling metrics
