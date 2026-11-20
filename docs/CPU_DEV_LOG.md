@@ -1,3 +1,4 @@
 # Sequential & Multi-Core Parallel CPU Log
 
 - Revision 1: Benchmark single-threaded sequential baseline on 500k records
+- Revision 2: Refine task chunking granularity in ParallelProcessor
