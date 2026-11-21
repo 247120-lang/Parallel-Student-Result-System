@@ -9,3 +9,4 @@
 - Revision 7: Update Javadoc comments for CPU processing engines
 - Revision 8: Balance FixedThreadPool worker count across logical cores
 - Revision 9: Benchmark single-threaded sequential baseline on 500k records
+- Revision 10: Refine task chunking granularity in ParallelProcessor
