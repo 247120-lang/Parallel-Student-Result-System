@@ -7,3 +7,4 @@
 - Revision 5: Verify percentage and letter grade accuracy across threads
 - Revision 6: Optimize per-student mark summation loop
 - Revision 7: Update Javadoc comments for CPU processing engines
+- Revision 8: Balance FixedThreadPool worker count across logical cores
