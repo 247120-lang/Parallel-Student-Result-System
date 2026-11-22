@@ -21,3 +21,4 @@
 - Revision 19: Document thread contention and speedup scaling metrics
 - Revision 20: Clean up ExecutorService shutdown and Future synchronization
 - Revision 21: Verify percentage and letter grade accuracy across threads
+- Revision 22: Optimize per-student mark summation loop
