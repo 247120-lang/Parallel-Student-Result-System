@@ -16,3 +16,4 @@
 - Revision 14: Optimize per-student mark summation loop
 - Revision 15: Update Javadoc comments for CPU processing engines
 - Revision 16: Balance FixedThreadPool worker count across logical cores
+- Revision 17: Benchmark single-threaded sequential baseline on 500k records
