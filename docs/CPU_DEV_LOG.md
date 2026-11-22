@@ -15,3 +15,4 @@
 - Revision 13: Verify percentage and letter grade accuracy across threads
 - Revision 14: Optimize per-student mark summation loop
 - Revision 15: Update Javadoc comments for CPU processing engines
+- Revision 16: Balance FixedThreadPool worker count across logical cores
