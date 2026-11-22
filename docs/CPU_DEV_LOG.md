@@ -22,3 +22,4 @@
 - Revision 20: Clean up ExecutorService shutdown and Future synchronization
 - Revision 21: Verify percentage and letter grade accuracy across threads
 - Revision 22: Optimize per-student mark summation loop
+- Revision 23: Update Javadoc comments for CPU processing engines
