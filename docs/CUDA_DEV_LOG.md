@@ -1,3 +1,4 @@
 # CUDA GPU Kernel & JCuda Integration Log
 
 - Revision 1: Document PCIe host-to-device array flattening overhead
+- Revision 2: Verify sm_75 cubin binary compatibility with JCuda runtime
