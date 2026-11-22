@@ -18,3 +18,4 @@
 - Revision 16: Balance FixedThreadPool worker count across logical cores
 - Revision 17: Benchmark single-threaded sequential baseline on 500k records
 - Revision 18: Refine task chunking granularity in ParallelProcessor
+- Revision 19: Document thread contention and speedup scaling metrics
