@@ -23,3 +23,4 @@
 - Revision 21: Verify percentage and letter grade accuracy across threads
 - Revision 22: Optimize per-student mark summation loop
 - Revision 23: Update Javadoc comments for CPU processing engines
+- Revision 24: Balance FixedThreadPool worker count across logical cores
