@@ -33,3 +33,4 @@
 - Revision 31: Update Javadoc comments for CPU processing engines
 - Revision 32: Balance FixedThreadPool worker count across logical cores
 - Revision 33: Benchmark single-threaded sequential baseline on 500k records
+- Revision 34: Refine task chunking granularity in ParallelProcessor
