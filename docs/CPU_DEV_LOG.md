@@ -31,3 +31,4 @@
 - Revision 29: Verify percentage and letter grade accuracy across threads
 - Revision 30: Optimize per-student mark summation loop
 - Revision 31: Update Javadoc comments for CPU processing engines
+- Revision 32: Balance FixedThreadPool worker count across logical cores
