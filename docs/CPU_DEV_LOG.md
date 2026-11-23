@@ -32,3 +32,4 @@
 - Revision 30: Optimize per-student mark summation loop
 - Revision 31: Update Javadoc comments for CPU processing engines
 - Revision 32: Balance FixedThreadPool worker count across logical cores
+- Revision 33: Benchmark single-threaded sequential baseline on 500k records
