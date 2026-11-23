@@ -30,3 +30,4 @@
 - Revision 28: Clean up ExecutorService shutdown and Future synchronization
 - Revision 29: Verify percentage and letter grade accuracy across threads
 - Revision 30: Optimize per-student mark summation loop
+- Revision 31: Update Javadoc comments for CPU processing engines
