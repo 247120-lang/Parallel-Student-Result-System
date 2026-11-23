@@ -34,3 +34,4 @@
 - Revision 32: Balance FixedThreadPool worker count across logical cores
 - Revision 33: Benchmark single-threaded sequential baseline on 500k records
 - Revision 34: Refine task chunking granularity in ParallelProcessor
+- Revision 35: Document thread contention and speedup scaling metrics
