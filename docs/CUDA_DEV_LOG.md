@@ -28,3 +28,4 @@
 - Revision 26: Verify sm_75 cubin binary compatibility with JCuda runtime
 - Revision 27: Refine GPU kernel grade boundary thresholds
 - Revision 28: Log 500k dataset throughput metrics on NVIDIA GPU
+- Revision 29: Optimize device memory allocation and cuMemFree cleanup
