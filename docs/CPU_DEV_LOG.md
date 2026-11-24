@@ -36,3 +36,4 @@
 - Revision 34: Refine task chunking granularity in ParallelProcessor
 - Revision 35: Document thread contention and speedup scaling metrics
 - Revision 36: Clean up ExecutorService shutdown and Future synchronization
+- Revision 37: Verify percentage and letter grade accuracy across threads
