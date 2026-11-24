@@ -35,3 +35,4 @@
 - Revision 33: Benchmark single-threaded sequential baseline on 500k records
 - Revision 34: Refine task chunking granularity in ParallelProcessor
 - Revision 35: Document thread contention and speedup scaling metrics
+- Revision 36: Clean up ExecutorService shutdown and Future synchronization
