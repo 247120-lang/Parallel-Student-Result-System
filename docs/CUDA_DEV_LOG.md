@@ -31,3 +31,4 @@
 - Revision 29: Optimize device memory allocation and cuMemFree cleanup
 - Revision 30: Add Javadoc notes for CudaProcessor array stride layout
 - Revision 31: Validate GPU output parity against sequential CPU baseline
+- Revision 32: Tune CUDA block size and grid dimensions for student batch
