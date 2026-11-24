@@ -32,3 +32,4 @@
 - Revision 30: Add Javadoc notes for CudaProcessor array stride layout
 - Revision 31: Validate GPU output parity against sequential CPU baseline
 - Revision 32: Tune CUDA block size and grid dimensions for student batch
+- Revision 33: Document PCIe host-to-device array flattening overhead
