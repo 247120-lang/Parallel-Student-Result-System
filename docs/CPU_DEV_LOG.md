@@ -41,3 +41,4 @@
 - Revision 39: Update Javadoc comments for CPU processing engines
 - Revision 40: Balance FixedThreadPool worker count across logical cores
 - Revision 41: Benchmark single-threaded sequential baseline on 500k records
+- Revision 42: Refine task chunking granularity in ParallelProcessor
