@@ -37,3 +37,4 @@
 - Revision 35: Document thread contention and speedup scaling metrics
 - Revision 36: Clean up ExecutorService shutdown and Future synchronization
 - Revision 37: Verify percentage and letter grade accuracy across threads
+- Revision 38: Optimize per-student mark summation loop
