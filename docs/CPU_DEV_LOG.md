@@ -39,3 +39,4 @@
 - Revision 37: Verify percentage and letter grade accuracy across threads
 - Revision 38: Optimize per-student mark summation loop
 - Revision 39: Update Javadoc comments for CPU processing engines
+- Revision 40: Balance FixedThreadPool worker count across logical cores
