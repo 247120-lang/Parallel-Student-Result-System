@@ -42,3 +42,4 @@
 - Revision 40: Balance FixedThreadPool worker count across logical cores
 - Revision 41: Benchmark single-threaded sequential baseline on 500k records
 - Revision 42: Refine task chunking granularity in ParallelProcessor
+- Revision 43: Document thread contention and speedup scaling metrics
