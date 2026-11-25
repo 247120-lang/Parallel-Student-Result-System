@@ -54,3 +54,4 @@
 - Revision 52: Clean up ExecutorService shutdown and Future synchronization
 - Revision 53: Verify percentage and letter grade accuracy across threads
 - Revision 54: Optimize per-student mark summation loop
+- Revision 55: Update Javadoc comments for CPU processing engines
