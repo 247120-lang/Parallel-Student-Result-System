@@ -56,3 +56,4 @@
 - Revision 54: Optimize per-student mark summation loop
 - Revision 55: Update Javadoc comments for CPU processing engines
 - Revision 56: Balance FixedThreadPool worker count across logical cores
+- Revision 57: Benchmark single-threaded sequential baseline on 500k records
