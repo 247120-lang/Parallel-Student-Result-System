@@ -59,3 +59,4 @@
 - Revision 57: Benchmark single-threaded sequential baseline on 500k records
 - Revision 58: Refine task chunking granularity in ParallelProcessor
 - Revision 59: Document thread contention and speedup scaling metrics
+- Revision 60: Clean up ExecutorService shutdown and Future synchronization
