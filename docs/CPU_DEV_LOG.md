@@ -63,3 +63,4 @@
 - Revision 61: Verify percentage and letter grade accuracy across threads
 - Revision 62: Optimize per-student mark summation loop
 - Revision 63: Update Javadoc comments for CPU processing engines
+- Revision 64: Balance FixedThreadPool worker count across logical cores
