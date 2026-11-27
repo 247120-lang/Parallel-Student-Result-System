@@ -75,3 +75,4 @@
 - Revision 73: Benchmark single-threaded sequential baseline on 500k records
 - Revision 74: Refine task chunking granularity in ParallelProcessor
 - Revision 75: Document thread contention and speedup scaling metrics
+- Revision 76: Clean up ExecutorService shutdown and Future synchronization
