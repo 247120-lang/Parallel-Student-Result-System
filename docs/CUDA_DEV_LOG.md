@@ -63,3 +63,4 @@
 - Revision 61: Optimize device memory allocation and cuMemFree cleanup
 - Revision 62: Add Javadoc notes for CudaProcessor array stride layout
 - Revision 63: Validate GPU output parity against sequential CPU baseline
+- Revision 64: Tune CUDA block size and grid dimensions for student batch
