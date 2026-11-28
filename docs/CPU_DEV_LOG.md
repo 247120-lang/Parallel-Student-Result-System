@@ -83,3 +83,4 @@
 - Revision 81: Benchmark single-threaded sequential baseline on 500k records
 - Revision 82: Refine task chunking granularity in ParallelProcessor
 - Revision 83: Document thread contention and speedup scaling metrics
+- Revision 84: Clean up ExecutorService shutdown and Future synchronization
