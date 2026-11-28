@@ -84,3 +84,4 @@
 - Revision 82: Refine task chunking granularity in ParallelProcessor
 - Revision 83: Document thread contention and speedup scaling metrics
 - Revision 84: Clean up ExecutorService shutdown and Future synchronization
+- Revision 85: Verify percentage and letter grade accuracy across threads
