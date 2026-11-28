@@ -82,3 +82,4 @@
 - Revision 80: Balance FixedThreadPool worker count across logical cores
 - Revision 81: Benchmark single-threaded sequential baseline on 500k records
 - Revision 82: Refine task chunking granularity in ParallelProcessor
+- Revision 83: Document thread contention and speedup scaling metrics
