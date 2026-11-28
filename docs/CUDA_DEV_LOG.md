@@ -76,3 +76,4 @@
 - Revision 74: Verify sm_75 cubin binary compatibility with JCuda runtime
 - Revision 75: Refine GPU kernel grade boundary thresholds
 - Revision 76: Log 500k dataset throughput metrics on NVIDIA GPU
+- Revision 77: Optimize device memory allocation and cuMemFree cleanup
