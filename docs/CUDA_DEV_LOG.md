@@ -78,3 +78,4 @@
 - Revision 76: Log 500k dataset throughput metrics on NVIDIA GPU
 - Revision 77: Optimize device memory allocation and cuMemFree cleanup
 - Revision 78: Add Javadoc notes for CudaProcessor array stride layout
+- Revision 79: Validate GPU output parity against sequential CPU baseline
