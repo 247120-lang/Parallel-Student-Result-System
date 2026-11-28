@@ -78,3 +78,4 @@
 - Revision 76: Clean up ExecutorService shutdown and Future synchronization
 - Revision 77: Verify percentage and letter grade accuracy across threads
 - Revision 78: Optimize per-student mark summation loop
+- Revision 79: Update Javadoc comments for CPU processing engines
