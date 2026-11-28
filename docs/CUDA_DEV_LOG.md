@@ -81,3 +81,4 @@
 - Revision 79: Validate GPU output parity against sequential CPU baseline
 - Revision 80: Tune CUDA block size and grid dimensions for student batch
 - Revision 81: Document PCIe host-to-device array flattening overhead
+- Revision 82: Verify sm_75 cubin binary compatibility with JCuda runtime
