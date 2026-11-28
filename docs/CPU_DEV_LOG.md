@@ -85,3 +85,4 @@
 - Revision 83: Document thread contention and speedup scaling metrics
 - Revision 84: Clean up ExecutorService shutdown and Future synchronization
 - Revision 85: Verify percentage and letter grade accuracy across threads
+- Revision 86: Optimize per-student mark summation loop
