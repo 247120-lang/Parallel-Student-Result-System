@@ -91,3 +91,4 @@
 - Revision 89: Benchmark single-threaded sequential baseline on 500k records
 - Revision 90: Refine task chunking granularity in ParallelProcessor
 - Revision 91: Document thread contention and speedup scaling metrics
+- Revision 92: Clean up ExecutorService shutdown and Future synchronization
