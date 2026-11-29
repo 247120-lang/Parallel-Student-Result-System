@@ -96,3 +96,4 @@
 - Revision 94: Optimize per-student mark summation loop
 - Revision 95: Update Javadoc comments for CPU processing engines
 - Revision 96: Balance FixedThreadPool worker count across logical cores
+- Revision 97: Benchmark single-threaded sequential baseline on 500k records
