@@ -93,3 +93,4 @@
 - Revision 91: Document thread contention and speedup scaling metrics
 - Revision 92: Clean up ExecutorService shutdown and Future synchronization
 - Revision 93: Verify percentage and letter grade accuracy across threads
+- Revision 94: Optimize per-student mark summation loop
