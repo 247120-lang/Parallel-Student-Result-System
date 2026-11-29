@@ -87,3 +87,4 @@
 - Revision 85: Verify percentage and letter grade accuracy across threads
 - Revision 86: Optimize per-student mark summation loop
 - Revision 87: Update Javadoc comments for CPU processing engines
+- Revision 88: Balance FixedThreadPool worker count across logical cores
