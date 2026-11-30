@@ -109,3 +109,4 @@
 - Revision 107: Refine GPU kernel grade boundary thresholds
 - Revision 108: Log 500k dataset throughput metrics on NVIDIA GPU
 - Revision 109: Optimize device memory allocation and cuMemFree cleanup
+- Revision 110: Add Javadoc notes for CudaProcessor array stride layout
