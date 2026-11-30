@@ -104,3 +104,4 @@
 - Revision 102: Optimize per-student mark summation loop
 - Revision 103: Update Javadoc comments for CPU processing engines
 - Revision 104: Balance FixedThreadPool worker count across logical cores
+- Revision 105: Benchmark single-threaded sequential baseline on 500k records
