@@ -98,3 +98,4 @@
 - Revision 96: Tune CUDA block size and grid dimensions for student batch
 - Revision 97: Document PCIe host-to-device array flattening overhead
 - Revision 98: Verify sm_75 cubin binary compatibility with JCuda runtime
+- Revision 99: Refine GPU kernel grade boundary thresholds
