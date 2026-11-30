@@ -99,3 +99,4 @@
 - Revision 97: Benchmark single-threaded sequential baseline on 500k records
 - Revision 98: Refine task chunking granularity in ParallelProcessor
 - Revision 99: Document thread contention and speedup scaling metrics
+- Revision 100: Clean up ExecutorService shutdown and Future synchronization
