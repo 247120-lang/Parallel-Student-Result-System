@@ -106,3 +106,4 @@
 - Revision 104: Balance FixedThreadPool worker count across logical cores
 - Revision 105: Benchmark single-threaded sequential baseline on 500k records
 - Revision 106: Refine task chunking granularity in ParallelProcessor
+- Revision 107: Document thread contention and speedup scaling metrics
