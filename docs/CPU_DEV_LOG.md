@@ -97,3 +97,4 @@
 - Revision 95: Update Javadoc comments for CPU processing engines
 - Revision 96: Balance FixedThreadPool worker count across logical cores
 - Revision 97: Benchmark single-threaded sequential baseline on 500k records
+- Revision 98: Refine task chunking granularity in ParallelProcessor
