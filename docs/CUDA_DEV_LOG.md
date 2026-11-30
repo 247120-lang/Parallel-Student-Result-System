@@ -103,3 +103,4 @@
 - Revision 101: Optimize device memory allocation and cuMemFree cleanup
 - Revision 102: Add Javadoc notes for CudaProcessor array stride layout
 - Revision 103: Validate GPU output parity against sequential CPU baseline
+- Revision 104: Tune CUDA block size and grid dimensions for student batch
