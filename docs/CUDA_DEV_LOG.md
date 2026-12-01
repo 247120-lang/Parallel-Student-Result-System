@@ -115,3 +115,4 @@
 - Revision 113: Document PCIe host-to-device array flattening overhead
 - Revision 114: Verify sm_75 cubin binary compatibility with JCuda runtime
 - Revision 115: Refine GPU kernel grade boundary thresholds
+- Revision 116: Log 500k dataset throughput metrics on NVIDIA GPU
