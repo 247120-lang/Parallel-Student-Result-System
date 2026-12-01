@@ -117,3 +117,4 @@
 - Revision 115: Document thread contention and speedup scaling metrics
 - Revision 116: Clean up ExecutorService shutdown and Future synchronization
 - Revision 117: Verify percentage and letter grade accuracy across threads
+- Revision 118: Optimize per-student mark summation loop
