@@ -114,3 +114,4 @@
 - Revision 112: Tune CUDA block size and grid dimensions for student batch
 - Revision 113: Document PCIe host-to-device array flattening overhead
 - Revision 114: Verify sm_75 cubin binary compatibility with JCuda runtime
+- Revision 115: Refine GPU kernel grade boundary thresholds
