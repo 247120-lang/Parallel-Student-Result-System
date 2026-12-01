@@ -120,3 +120,4 @@
 - Revision 118: Add Javadoc notes for CudaProcessor array stride layout
 - Revision 119: Validate GPU output parity against sequential CPU baseline
 - Revision 120: Tune CUDA block size and grid dimensions for student batch
+- Revision 121: Document PCIe host-to-device array flattening overhead
