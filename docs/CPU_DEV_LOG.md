@@ -122,3 +122,4 @@
 - Revision 120: Balance FixedThreadPool worker count across logical cores
 - Revision 121: Benchmark single-threaded sequential baseline on 500k records
 - Revision 122: Refine task chunking granularity in ParallelProcessor
+- Revision 123: Document thread contention and speedup scaling metrics
