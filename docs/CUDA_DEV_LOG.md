@@ -135,3 +135,4 @@
 - Revision 133: Optimize device memory allocation and cuMemFree cleanup
 - Revision 134: Add Javadoc notes for CudaProcessor array stride layout
 - Revision 135: Validate GPU output parity against sequential CPU baseline
+- Revision 136: Tune CUDA block size and grid dimensions for student batch
