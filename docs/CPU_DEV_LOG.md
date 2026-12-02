@@ -124,3 +124,4 @@
 - Revision 122: Refine task chunking granularity in ParallelProcessor
 - Revision 123: Document thread contention and speedup scaling metrics
 - Revision 124: Clean up ExecutorService shutdown and Future synchronization
+- Revision 125: Verify percentage and letter grade accuracy across threads
