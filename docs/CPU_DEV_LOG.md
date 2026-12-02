@@ -125,3 +125,4 @@
 - Revision 123: Document thread contention and speedup scaling metrics
 - Revision 124: Clean up ExecutorService shutdown and Future synchronization
 - Revision 125: Verify percentage and letter grade accuracy across threads
+- Revision 126: Optimize per-student mark summation loop
