@@ -119,3 +119,4 @@
 - Revision 117: Verify percentage and letter grade accuracy across threads
 - Revision 118: Optimize per-student mark summation loop
 - Revision 119: Update Javadoc comments for CPU processing engines
+- Revision 120: Balance FixedThreadPool worker count across logical cores
