@@ -130,3 +130,4 @@
 - Revision 128: Tune CUDA block size and grid dimensions for student batch
 - Revision 129: Document PCIe host-to-device array flattening overhead
 - Revision 130: Verify sm_75 cubin binary compatibility with JCuda runtime
+- Revision 131: Refine GPU kernel grade boundary thresholds
