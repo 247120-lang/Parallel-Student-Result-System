@@ -127,3 +127,4 @@
 - Revision 125: Verify percentage and letter grade accuracy across threads
 - Revision 126: Optimize per-student mark summation loop
 - Revision 127: Update Javadoc comments for CPU processing engines
+- Revision 128: Balance FixedThreadPool worker count across logical cores
