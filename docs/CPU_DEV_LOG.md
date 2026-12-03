@@ -131,3 +131,4 @@
 - Revision 129: Benchmark single-threaded sequential baseline on 500k records
 - Revision 130: Refine task chunking granularity in ParallelProcessor
 - Revision 131: Document thread contention and speedup scaling metrics
+- Revision 132: Clean up ExecutorService shutdown and Future synchronization
