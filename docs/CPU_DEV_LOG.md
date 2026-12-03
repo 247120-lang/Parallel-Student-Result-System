@@ -136,3 +136,4 @@
 - Revision 134: Optimize per-student mark summation loop
 - Revision 135: Update Javadoc comments for CPU processing engines
 - Revision 136: Balance FixedThreadPool worker count across logical cores
+- Revision 137: Benchmark single-threaded sequential baseline on 500k records
