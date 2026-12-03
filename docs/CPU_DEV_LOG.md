@@ -133,3 +133,4 @@
 - Revision 131: Document thread contention and speedup scaling metrics
 - Revision 132: Clean up ExecutorService shutdown and Future synchronization
 - Revision 133: Verify percentage and letter grade accuracy across threads
+- Revision 134: Optimize per-student mark summation loop
