@@ -138,3 +138,4 @@
 - Revision 136: Balance FixedThreadPool worker count across logical cores
 - Revision 137: Benchmark single-threaded sequential baseline on 500k records
 - Revision 138: Refine task chunking granularity in ParallelProcessor
+- Revision 139: Document thread contention and speedup scaling metrics
