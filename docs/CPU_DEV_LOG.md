@@ -142,3 +142,4 @@
 - Revision 140: Clean up ExecutorService shutdown and Future synchronization
 - Revision 141: Verify percentage and letter grade accuracy across threads
 - Revision 142: Optimize per-student mark summation loop
+- Revision 143: Update Javadoc comments for CPU processing engines
