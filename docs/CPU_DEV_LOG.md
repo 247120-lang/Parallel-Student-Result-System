@@ -147,3 +147,4 @@
 - Revision 145: Benchmark single-threaded sequential baseline on 500k records
 - Revision 146: Refine task chunking granularity in ParallelProcessor
 - Revision 147: Document thread contention and speedup scaling metrics
+- Revision 148: Clean up ExecutorService shutdown and Future synchronization
