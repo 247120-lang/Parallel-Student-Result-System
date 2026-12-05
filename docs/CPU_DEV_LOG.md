@@ -152,3 +152,4 @@
 - Revision 150: Optimize per-student mark summation loop
 - Revision 151: Update Javadoc comments for CPU processing engines
 - Revision 152: Balance FixedThreadPool worker count across logical cores
+- Revision 153: Benchmark single-threaded sequential baseline on 500k records
