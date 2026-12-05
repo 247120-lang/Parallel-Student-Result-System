@@ -157,3 +157,4 @@
 - Revision 155: Document thread contention and speedup scaling metrics
 - Revision 156: Clean up ExecutorService shutdown and Future synchronization
 - Revision 157: Verify percentage and letter grade accuracy across threads
+- Revision 158: Optimize per-student mark summation loop
