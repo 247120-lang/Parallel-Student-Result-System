@@ -173,3 +173,4 @@
 - Revision 171: Refine GPU kernel grade boundary thresholds
 - Revision 172: Log 500k dataset throughput metrics on NVIDIA GPU
 - Revision 173: Optimize device memory allocation and cuMemFree cleanup
+- Revision 174: Add Javadoc notes for CudaProcessor array stride layout
