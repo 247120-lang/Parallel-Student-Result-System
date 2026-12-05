@@ -169,3 +169,4 @@
 - Revision 167: Validate GPU output parity against sequential CPU baseline
 - Revision 168: Tune CUDA block size and grid dimensions for student batch
 - Revision 169: Document PCIe host-to-device array flattening overhead
+- Revision 170: Verify sm_75 cubin binary compatibility with JCuda runtime
