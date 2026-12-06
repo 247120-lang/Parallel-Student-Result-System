@@ -159,3 +159,4 @@
 - Revision 157: Verify percentage and letter grade accuracy across threads
 - Revision 158: Optimize per-student mark summation loop
 - Revision 159: Update Javadoc comments for CPU processing engines
+- Revision 160: Balance FixedThreadPool worker count across logical cores
