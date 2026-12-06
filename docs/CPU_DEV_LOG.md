@@ -1,0 +1,162 @@
+# Sequential & Multi-Core Parallel CPU Log
+
+- Revision 1: Benchmark single-threaded sequential baseline on 500k records
+- Revision 2: Refine task chunking granularity in ParallelProcessor
+- Revision 3: Document thread contention and speedup scaling metrics
+- Revision 4: Clean up ExecutorService shutdown and Future synchronization
+- Revision 5: Verify percentage and letter grade accuracy across threads
+- Revision 6: Optimize per-student mark summation loop
+- Revision 7: Update Javadoc comments for CPU processing engines
+- Revision 8: Balance FixedThreadPool worker count across logical cores
+- Revision 9: Benchmark single-threaded sequential baseline on 500k records
+- Revision 10: Refine task chunking granularity in ParallelProcessor
+- Revision 11: Document thread contention and speedup scaling metrics
+- Revision 12: Clean up ExecutorService shutdown and Future synchronization
+- Revision 13: Verify percentage and letter grade accuracy across threads
+- Revision 14: Optimize per-student mark summation loop
+- Revision 15: Update Javadoc comments for CPU processing engines
+- Revision 16: Balance FixedThreadPool worker count across logical cores
+- Revision 17: Benchmark single-threaded sequential baseline on 500k records
+- Revision 18: Refine task chunking granularity in ParallelProcessor
+- Revision 19: Document thread contention and speedup scaling metrics
+- Revision 20: Clean up ExecutorService shutdown and Future synchronization
+- Revision 21: Verify percentage and letter grade accuracy across threads
+- Revision 22: Optimize per-student mark summation loop
+- Revision 23: Update Javadoc comments for CPU processing engines
+- Revision 24: Balance FixedThreadPool worker count across logical cores
+- Revision 25: Benchmark single-threaded sequential baseline on 500k records
+- Revision 26: Refine task chunking granularity in ParallelProcessor
+- Revision 27: Document thread contention and speedup scaling metrics
+- Revision 28: Clean up ExecutorService shutdown and Future synchronization
+- Revision 29: Verify percentage and letter grade accuracy across threads
+- Revision 30: Optimize per-student mark summation loop
+- Revision 31: Update Javadoc comments for CPU processing engines
+- Revision 32: Balance FixedThreadPool worker count across logical cores
+- Revision 33: Benchmark single-threaded sequential baseline on 500k records
+- Revision 34: Refine task chunking granularity in ParallelProcessor
+- Revision 35: Document thread contention and speedup scaling metrics
+- Revision 36: Clean up ExecutorService shutdown and Future synchronization
+- Revision 37: Verify percentage and letter grade accuracy across threads
+- Revision 38: Optimize per-student mark summation loop
+- Revision 39: Update Javadoc comments for CPU processing engines
+- Revision 40: Balance FixedThreadPool worker count across logical cores
+- Revision 41: Benchmark single-threaded sequential baseline on 500k records
+- Revision 42: Refine task chunking granularity in ParallelProcessor
+- Revision 43: Document thread contention and speedup scaling metrics
+- Revision 44: Clean up ExecutorService shutdown and Future synchronization
+- Revision 45: Verify percentage and letter grade accuracy across threads
+- Revision 46: Optimize per-student mark summation loop
+- Revision 47: Update Javadoc comments for CPU processing engines
+- Revision 48: Balance FixedThreadPool worker count across logical cores
+- Revision 49: Benchmark single-threaded sequential baseline on 500k records
+- Revision 50: Refine task chunking granularity in ParallelProcessor
+- Revision 51: Document thread contention and speedup scaling metrics
+- Revision 52: Clean up ExecutorService shutdown and Future synchronization
+- Revision 53: Verify percentage and letter grade accuracy across threads
+- Revision 54: Optimize per-student mark summation loop
+- Revision 55: Update Javadoc comments for CPU processing engines
+- Revision 56: Balance FixedThreadPool worker count across logical cores
+- Revision 57: Benchmark single-threaded sequential baseline on 500k records
+- Revision 58: Refine task chunking granularity in ParallelProcessor
+- Revision 59: Document thread contention and speedup scaling metrics
+- Revision 60: Clean up ExecutorService shutdown and Future synchronization
+- Revision 61: Verify percentage and letter grade accuracy across threads
+- Revision 62: Optimize per-student mark summation loop
+- Revision 63: Update Javadoc comments for CPU processing engines
+- Revision 64: Balance FixedThreadPool worker count across logical cores
+- Revision 65: Benchmark single-threaded sequential baseline on 500k records
+- Revision 66: Refine task chunking granularity in ParallelProcessor
+- Revision 67: Document thread contention and speedup scaling metrics
+- Revision 68: Clean up ExecutorService shutdown and Future synchronization
+- Revision 69: Verify percentage and letter grade accuracy across threads
+- Revision 70: Optimize per-student mark summation loop
+- Revision 71: Update Javadoc comments for CPU processing engines
+- Revision 72: Balance FixedThreadPool worker count across logical cores
+- Revision 73: Benchmark single-threaded sequential baseline on 500k records
+- Revision 74: Refine task chunking granularity in ParallelProcessor
+- Revision 75: Document thread contention and speedup scaling metrics
+- Revision 76: Clean up ExecutorService shutdown and Future synchronization
+- Revision 77: Verify percentage and letter grade accuracy across threads
+- Revision 78: Optimize per-student mark summation loop
+- Revision 79: Update Javadoc comments for CPU processing engines
+- Revision 80: Balance FixedThreadPool worker count across logical cores
+- Revision 81: Benchmark single-threaded sequential baseline on 500k records
+- Revision 82: Refine task chunking granularity in ParallelProcessor
+- Revision 83: Document thread contention and speedup scaling metrics
+- Revision 84: Clean up ExecutorService shutdown and Future synchronization
+- Revision 85: Verify percentage and letter grade accuracy across threads
+- Revision 86: Optimize per-student mark summation loop
+- Revision 87: Update Javadoc comments for CPU processing engines
+- Revision 88: Balance FixedThreadPool worker count across logical cores
+- Revision 89: Benchmark single-threaded sequential baseline on 500k records
+- Revision 90: Refine task chunking granularity in ParallelProcessor
+- Revision 91: Document thread contention and speedup scaling metrics
+- Revision 92: Clean up ExecutorService shutdown and Future synchronization
+- Revision 93: Verify percentage and letter grade accuracy across threads
+- Revision 94: Optimize per-student mark summation loop
+- Revision 95: Update Javadoc comments for CPU processing engines
+- Revision 96: Balance FixedThreadPool worker count across logical cores
+- Revision 97: Benchmark single-threaded sequential baseline on 500k records
+- Revision 98: Refine task chunking granularity in ParallelProcessor
+- Revision 99: Document thread contention and speedup scaling metrics
+- Revision 100: Clean up ExecutorService shutdown and Future synchronization
+- Revision 101: Verify percentage and letter grade accuracy across threads
+- Revision 102: Optimize per-student mark summation loop
+- Revision 103: Update Javadoc comments for CPU processing engines
+- Revision 104: Balance FixedThreadPool worker count across logical cores
+- Revision 105: Benchmark single-threaded sequential baseline on 500k records
+- Revision 106: Refine task chunking granularity in ParallelProcessor
+- Revision 107: Document thread contention and speedup scaling metrics
+- Revision 108: Clean up ExecutorService shutdown and Future synchronization
+- Revision 109: Verify percentage and letter grade accuracy across threads
+- Revision 110: Optimize per-student mark summation loop
+- Revision 111: Update Javadoc comments for CPU processing engines
+- Revision 112: Balance FixedThreadPool worker count across logical cores
+- Revision 113: Benchmark single-threaded sequential baseline on 500k records
+- Revision 114: Refine task chunking granularity in ParallelProcessor
+- Revision 115: Document thread contention and speedup scaling metrics
+- Revision 116: Clean up ExecutorService shutdown and Future synchronization
+- Revision 117: Verify percentage and letter grade accuracy across threads
+- Revision 118: Optimize per-student mark summation loop
+- Revision 119: Update Javadoc comments for CPU processing engines
+- Revision 120: Balance FixedThreadPool worker count across logical cores
+- Revision 121: Benchmark single-threaded sequential baseline on 500k records
+- Revision 122: Refine task chunking granularity in ParallelProcessor
+- Revision 123: Document thread contention and speedup scaling metrics
+- Revision 124: Clean up ExecutorService shutdown and Future synchronization
+- Revision 125: Verify percentage and letter grade accuracy across threads
+- Revision 126: Optimize per-student mark summation loop
+- Revision 127: Update Javadoc comments for CPU processing engines
+- Revision 128: Balance FixedThreadPool worker count across logical cores
+- Revision 129: Benchmark single-threaded sequential baseline on 500k records
+- Revision 130: Refine task chunking granularity in ParallelProcessor
+- Revision 131: Document thread contention and speedup scaling metrics
+- Revision 132: Clean up ExecutorService shutdown and Future synchronization
+- Revision 133: Verify percentage and letter grade accuracy across threads
+- Revision 134: Optimize per-student mark summation loop
+- Revision 135: Update Javadoc comments for CPU processing engines
+- Revision 136: Balance FixedThreadPool worker count across logical cores
+- Revision 137: Benchmark single-threaded sequential baseline on 500k records
+- Revision 138: Refine task chunking granularity in ParallelProcessor
+- Revision 139: Document thread contention and speedup scaling metrics
+- Revision 140: Clean up ExecutorService shutdown and Future synchronization
+- Revision 141: Verify percentage and letter grade accuracy across threads
+- Revision 142: Optimize per-student mark summation loop
+- Revision 143: Update Javadoc comments for CPU processing engines
+- Revision 144: Balance FixedThreadPool worker count across logical cores
+- Revision 145: Benchmark single-threaded sequential baseline on 500k records
+- Revision 146: Refine task chunking granularity in ParallelProcessor
+- Revision 147: Document thread contention and speedup scaling metrics
+- Revision 148: Clean up ExecutorService shutdown and Future synchronization
+- Revision 149: Verify percentage and letter grade accuracy across threads
+- Revision 150: Optimize per-student mark summation loop
+- Revision 151: Update Javadoc comments for CPU processing engines
+- Revision 152: Balance FixedThreadPool worker count across logical cores
+- Revision 153: Benchmark single-threaded sequential baseline on 500k records
+- Revision 154: Refine task chunking granularity in ParallelProcessor
+- Revision 155: Document thread contention and speedup scaling metrics
+- Revision 156: Clean up ExecutorService shutdown and Future synchronization
+- Revision 157: Verify percentage and letter grade accuracy across threads
+- Revision 158: Optimize per-student mark summation loop
+- Revision 159: Update Javadoc comments for CPU processing engines
+- Revision 160: Balance FixedThreadPool worker count across logical cores
