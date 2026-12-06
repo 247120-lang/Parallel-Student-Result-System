@@ -1,6 +1,9 @@
 # Sequential & Multi-Core Parallel CPU Log
-- Implemented sequential CPU processing.
-- Tested multi-core parallel processing.
-- Improved task chunking.
-- Tested percentage and letter grade accuracy.
-- Updated CPU processing documentation.
+- Balance FixedThreadPool worker count across logical cores
+- Benchmark sequential processing on 500k records
+- Refine task chunking in ParallelProcessor
+- Document thread contention and speedup metrics
+- Improve ExecutorService shutdown and synchronization
+- Verify percentage and letter grade accuracy
+- Optimize per-student mark calculations
+- Update CPU processing documentation
