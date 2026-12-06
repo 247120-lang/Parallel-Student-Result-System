@@ -179,3 +179,4 @@
 - Revision 177: Document PCIe host-to-device array flattening overhead
 - Revision 178: Verify sm_75 cubin binary compatibility with JCuda runtime
 - Revision 179: Refine GPU kernel grade boundary thresholds
+- Revision 180: Log 500k dataset throughput metrics on NVIDIA GPU
